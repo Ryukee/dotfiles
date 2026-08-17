@@ -19,6 +19,10 @@
 
 $env.config = {
   shell_integration: {
-    osc133: false    # 解决在wezterm中每按一个键就滚动一次缓冲区的bug  https://github.com/wezterm/wezterm/discussions/5859
+    # 解决在wezterm中每按一个键就滚动一次缓冲区的bug  https://github.com/wezterm/wezterm/discussions/5859
+    osc133: false 
   }
 }
+
+# 解决conda在nushell中不支持的问题  https://github.com/nushell/nu_scripts/tree/main/modules/virtual_environments
+use ~/.config/nushell/virtual_environments/conda.nu

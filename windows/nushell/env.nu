@@ -17,7 +17,7 @@
 # You can remove these comments if you want or leave
 # them for future reference.
 
-
+$env.CONDA_NO_PROMPT = true                              # 禁用nushell的对conda提示符修改, 因为starship中已经有相关的提示符了
 $env.STARSHIP_SHELL = "nu"
 # starship init nu | save -f ~/.cache/starship/init.nu   # 用starship初始化nu的配置文件, 只需要执行一次
 use ~/.cache/starship/init.nu                            # 加载starship在nu的配置文件
